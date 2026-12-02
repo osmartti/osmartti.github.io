@@ -87,6 +87,26 @@
 	</div>
 	<div class="topic-container fade-in delay-1">
 		<div>
+			<h2 class="padded-title">CV</h2>
+			<p>
+				For a more detailed overview of my experience and skills,
+				download my CV.
+			</p>
+			<a
+				href="/CV2026.pdf"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="link"
+			>
+				<div class="social-link-container">
+					<img src="images/pdf.png" alt="PDF Icon" />
+					<p>Download CV</p>
+				</div>
+			</a>
+		</div>
+	</div>
+	<div class="topic-container fade-in delay-1">
+		<div>
 			<h2 class="padded-title">Find me</h2>
 			<a
 				href="https://www.linkedin.com/in/ossi-marttinen-38823414b"
